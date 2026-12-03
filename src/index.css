@@ -1,0 +1,278 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #121212;
+    color: #e0e0e0;
+    user-select: none;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Microsoft YaHei", "PingFang SC", sans-serif;
+  }
+}
+
+/* Custom PotPlayer slider styling */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+  background: #333333;
+  border-radius: 2px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ffffff;
+  margin-top: -3px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.5);
+  transition: transform 0.1s ease;
+}
+
+input[type="range"]:hover::-webkit-slider-thumb {
+  transform: scale(1.3);
+  background: #3d9be9;
+}
+
+/* Subtitle Style Presets */
+
+/* 1. 人人字幕组 YYeTs (Yellow Chinese + White English with Heavy Outline) */
+.sub-preset-yyets {
+  text-align: center;
+  line-height: 1.35;
+}
+.sub-preset-yyets .sub-zh {
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  font-weight: 700;
+  font-size: clamp(20px, 3.2vw, 36px);
+  color: #ffeb3b;
+  text-shadow: 
+    -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000,
+    -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000,
+    0 3px 6px rgba(0,0,0,0.9);
+  letter-spacing: 0.5px;
+}
+.sub-preset-yyets .sub-en {
+  font-family: Arial, "Helvetica Neue", sans-serif;
+  font-weight: 600;
+  font-size: clamp(14px, 2.1vw, 24px);
+  color: #ffffff;
+  text-shadow: 
+    -1.5px -1.5px 0 #000, 1.5px -1.5px 0 #000, -1.5px 1.5px 0 #000, 1.5px 1.5px 0 #000,
+    0 2px 4px rgba(0,0,0,0.9);
+  margin-top: 2px;
+}
+
+/* 2. 腾讯视频 (Tencent Video - Modern Clean White with Soft Dark Shadow) */
+.sub-preset-tencent {
+  text-align: center;
+  line-height: 1.4;
+}
+.sub-preset-tencent .sub-zh {
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-weight: 600;
+  font-size: clamp(19px, 3vw, 34px);
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.85), 0 0 8px rgba(0,0,0,0.7);
+  letter-spacing: 1px;
+}
+.sub-preset-tencent .sub-en {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: 400;
+  font-size: clamp(13px, 1.9vw, 21px);
+  color: #e2e8f0;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+  margin-top: 2px;
+}
+
+/* 3. 爱奇艺 (iQIYI - Crisp White with subtle Green tint highlight) */
+.sub-preset-iqiyi {
+  text-align: center;
+  line-height: 1.35;
+}
+.sub-preset-iqiyi .sub-zh {
+  font-family: "Microsoft YaHei", "SimHei", sans-serif;
+  font-weight: 700;
+  font-size: clamp(20px, 3.1vw, 35px);
+  color: #ffffff;
+  text-shadow: 
+    0 0 3px #000, 0 0 6px #00c73c, -1.5px -1.5px 0 #000, 1.5px 1.5px 0 #000;
+}
+.sub-preset-iqiyi .sub-en {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  font-weight: 500;
+  font-size: clamp(14px, 2vw, 22px);
+  color: #a7f3d0;
+  text-shadow: 0 1px 3px #000, -1px -1px 0 #000, 1px 1px 0 #000;
+  margin-top: 2px;
+}
+
+/* 4. 斗鱼 (Douyu - Bold Gaming Live Streamer Style) */
+.sub-preset-douyu {
+  text-align: center;
+  line-height: 1.3;
+}
+.sub-preset-douyu .sub-zh {
+  font-family: "Impact", "Microsoft YaHei", sans-serif;
+  font-weight: 900;
+  font-size: clamp(22px, 3.4vw, 38px);
+  color: #ff9900;
+  text-shadow: 
+    -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000,
+    0 0 10px rgba(255,153,0,0.6);
+  letter-spacing: 0.5px;
+}
+.sub-preset-douyu .sub-en {
+  font-family: "Arial Black", Gadget, sans-serif;
+  font-weight: 800;
+  font-size: clamp(14px, 2.2vw, 24px);
+  color: #ffffff;
+  text-shadow: -1.5px -1.5px 0 #000, 1.5px 1.5px 0 #000, 0 0 6px #ff9900;
+  margin-top: 1px;
+}
+
+/* 5. 哔哩哔哩 (Bilibili - Bold High Contrast Anime/Danmaku Feel) */
+.sub-preset-bilibili {
+  text-align: center;
+  line-height: 1.35;
+}
+.sub-preset-bilibili .sub-zh {
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-weight: 800;
+  font-size: clamp(20px, 3.2vw, 36px);
+  color: #ffffff;
+  text-shadow: 
+    -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000,
+    0 2px 8px rgba(0,0,0,0.95);
+  letter-spacing: 0.8px;
+}
+.sub-preset-bilibili .sub-en {
+  font-family: "Consolas", "Segoe UI", sans-serif;
+  font-weight: 600;
+  font-size: clamp(14px, 2.1vw, 23px);
+  color: #fb7299;
+  text-shadow: -1.5px -1.5px 0 #000, 1.5px 1.5px 0 #000;
+  margin-top: 2px;
+}
+
+/* 6. IMAX (Cinematic Wide Warm Tint) */
+.sub-preset-imax {
+  text-align: center;
+  line-height: 1.45;
+  letter-spacing: 1.5px;
+}
+.sub-preset-imax .sub-zh {
+  font-family: "Georgia", "SimSun", "Songti SC", serif;
+  font-weight: 600;
+  font-size: clamp(21px, 3.2vw, 36px);
+  color: #f7e7ce;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.95), 0 0 12px rgba(0,0,0,0.8);
+}
+.sub-preset-imax .sub-en {
+  font-family: "Times New Roman", serif;
+  font-style: italic;
+  font-size: clamp(14px, 2vw, 23px);
+  color: #e5d5be;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.9);
+  margin-top: 4px;
+}
+
+/* 7. HBO (Classic Yellow Bold Sans with High Contrast Black Box/Stroke) */
+.sub-preset-hbo {
+  text-align: center;
+  line-height: 1.35;
+}
+.sub-preset-hbo .sub-zh {
+  font-family: "Helvetica Neue", "Arial", "Microsoft YaHei", sans-serif;
+  font-weight: 800;
+  font-size: clamp(20px, 3.2vw, 36px);
+  color: #ffe600;
+  text-shadow: 
+    -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000,
+    0 3px 5px rgba(0,0,0,0.9);
+}
+.sub-preset-hbo .sub-en {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(13px, 1.9vw, 21px);
+  color: #ffffff;
+  text-shadow: -1.5px -1.5px 0 #000, 1.5px 1.5px 0 #000;
+  margin-top: 2px;
+}
+
+/* 8. Netflix (Clean Modern White with Translucent Background Capsule) */
+.sub-preset-netflix {
+  display: inline-block;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(2px);
+  padding: 6px 16px;
+  border-radius: 4px;
+  text-align: center;
+  line-height: 1.35;
+}
+.sub-preset-netflix .sub-zh {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif;
+  font-weight: 600;
+  font-size: clamp(18px, 2.9vw, 32px);
+  color: #ffffff;
+}
+.sub-preset-netflix .sub-en {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-weight: 400;
+  font-size: clamp(13px, 1.9vw, 21px);
+  color: #e5e5e5;
+  margin-top: 2px;
+}
+
+/* 9. YouTube (High-contrast Rounded Box CC) */
+.sub-preset-youtube {
+  display: inline-block;
+  background: rgba(8, 8, 8, 0.85);
+  padding: 4px 12px;
+  border-radius: 3px;
+  text-align: center;
+  line-height: 1.3;
+}
+.sub-preset-youtube .sub-zh {
+  font-family: "Roboto", "Microsoft YaHei", sans-serif;
+  font-weight: 500;
+  font-size: clamp(18px, 2.8vw, 30px);
+  color: #ffffff;
+}
+.sub-preset-youtube .sub-en {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: clamp(13px, 1.8vw, 20px);
+  color: #cccccc;
+  margin-top: 1px;
+}
+
+/* Custom scrollbar for menus */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+::-webkit-scrollbar-thumb {
+  background: #444444;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #555555;
+}

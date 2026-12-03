@@ -1,0 +1,8 @@
+{
+  "name": "MKV 播放器 - PotPlayer 风格",
+  "description": "基于 PotPlayer 经典界面的 MKV 视频播放器，支持英文字幕智能翻译为中文与人人影视、B站、Netflix、IMAX 等 9 种多平台字幕风格实时切换",
+  "prompt": "MKV 视频播放器，操作界面借鉴 PotPlayer，英文字幕自动翻译成中文，支持人人字幕组、腾讯视频、爱奇艺、斗鱼、哔哩哔哩、IMAX、HBO、Netflix、YouTube 风格切换",
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
